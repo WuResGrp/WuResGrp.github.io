@@ -249,17 +249,31 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
 
 
-<p style="line-height:2">A multiscale simulation platform for complex chemical systems. Designed for the computational modeling and simulation of materials and molecular systems, 
-    the program supports single-point calculations, geometry optimization, and molecular dynamics simulations.</p>
+<p style="line-height:2">M57 is a multiscale simulation program for molecules and materials. Users can build single-level or multilevel models and choose the computational method for each level independently, including density functional theory (DFT) and molecular mechanics (MM) force fields.</p>
 
 
 
-<p style="line-height:2">The program can construct single-level or multilevel models, and the computational method can be selected independently for each level. 
-    For example, quantum mechanics (QM) and molecular mechanics (MM) can be combined to construct a QM/MM model.
+<p style="line-height:2">Quantum mechanical/molecular mechanical (QM/MM) calculations use electrostatic embedding, so the QM region is polarized by its MM environment. M57 treats both covalent and ionic QM/MM boundaries: the (multilink) F* method[1] is used where the boundary cuts covalent bonds, and the level-shifted embedded cluster (LSEC) method[2] is used for ionic systems such as metal oxides. This makes the program suitable for complex systems such as metal–organic frameworks and oxide surfaces.</p>
+
+
+
+<p style="line-height:2">M57 supports single-point calculations, geometry optimizations, and molecular dynamics simulations.</p>
+
+
+
+<p style="line-height:2"><strong>References</strong></p>
+
+
+
+<p style="line-height:2">[1] Wu, X.-P.; Gagliardi, L.; Truhlar, D. G. Multilink F* Method for Combined Quantum Mechanical and Molecular Mechanical Calculations of Complex Systems. J. Chem. Theory Comput. 2019, 15, 4208–4217.<br>
+	<a href="https://doi.org/10.1021/acs.jctc.9b00274">https://doi.org/10.1021/acs.jctc.9b00274</a>
 </p>
 
 
 
+<p style="line-height:2">[2] Yang, M.-Y.; Wu, X.-P. Level-Shifted Embedded Cluster Method for Modeling the Chemistry of Metal Oxides. J. Chem. Theory Comput. 2024, 20, 1386–1397.<br>
+	<a href="https://doi.org/10.1021/acs.jctc.3c01123">https://doi.org/10.1021/acs.jctc.3c01123</a>
+</p>
 <p><strong>M57 documents</strong></p>
 
 
