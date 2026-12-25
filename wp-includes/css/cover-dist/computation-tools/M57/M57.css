@@ -1,0 +1,68 @@
+#M57-download {
+    display: block;
+    width: max-content;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
+    cursor: pointer;
+
+    transition:
+        color 0.25s ease,
+        text-underline-offset 0.25s ease,
+        text-decoration-thickness 0.25s ease;
+}
+
+#M57-download:hover {
+    color: #3498db;
+    text-underline-offset: 7px;
+    text-decoration-thickness: 1px;
+}
+
+/* 弹窗 */
+.download-group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+}
+
+.download-comment-label {
+    display: block;
+    width: 100%;
+    text-align: left;
+    font-weight: 700;
+}
+
+.download-file-row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.download-file-row label {
+    text-align: left;
+    flex: 1;
+}
+
+.download-file-row button {
+    flex-shrink: 0;
+}
+
+#user-info-div {
+    margin-top: 20px;
+}
+
+/* 临时公告文字（M57 暂不开放下载提示） */
+#download-modal .m57-notice-text {
+    margin: 0 0 8px 0;
+    line-height: 1.9;
+    color: #1e293b;
+    overflow-wrap: anywhere;
+}
+
+#download-modal .m57-notice-text a {
+    color: #3b82f6;
+}
